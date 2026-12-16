@@ -1,0 +1,29 @@
+# Photographic ritual assets
+
+## Aged bronze disc — V7
+
+Saved asset: `dist/assets/ritual/bronze-disc-v1.png`. Generated with the built-in image_gen tool; original transparent PNG preserved. A contemporary object inspired by antique bronze mirrors, not an authenticated historical instrument. Accurate trigram signs and the selected hexagram are overlaid in code.
+
+Use case: product-mockup. A single exceptionally realistic aged Chinese bronze circular ritual plate, contemporary art object inspired by antique bronze mirrors, photographed as a museum object. NOT a compass, machine, clock or precision instrument. Straight-on orthographic view of the front, perfectly centered, exact circular silhouette filling 92% of a square canvas. True transparent background outside the plate, no floor, no drop shadow, no props. Entire face opaque. Restrained dark brown bronze with irregular deep olive-green patina, worn copper highlights, tiny casting pits, fine scratches and softened hand-worn edges. Soft broad upper-left warm light, gentle fill. The outermost broad rim (radius 84–100% of the object) has low-relief traditional Chinese flowing cloud-scroll ornament, subtle and timeworn, not mechanical repeating teeth. A wide quiet plain annular band (radius 57–83%) in dark weathered bronze, deliberately left EMPTY for accurate digitally overlaid trigrams. The central circular recessed area (radius 0–55%) is very dark mottled green-black aged bronze, tactile and matte, completely empty, no central knob, no hole, no picture. Only two softened, irregular concentric raised borders separate these zones. No polished chrome, no bright gold, no radial precision ticks, no scales, no numerals, no letters, no text, no trigrams, no yin-yang symbol, no screws, no bolts, no gears. Photograph-like natural material and surface relief, not stylized CGI, no symmetrical perfect computer machining. A quiet ancient Chinese material language, highly detailed real-object photography, 1:1 square.
+
+Generated with the built-in image_gen tool. These are AI-generated photographic-style materials, not photographs of authenticated historical objects.
+
+Saved project assets (original alpha-preserving PNGs):
+- `dist/assets/ritual/coin-sides-v1.png` — front and reverse atlas, 1774 × 887.
+- `dist/assets/ritual/bamboo-vessel-v1.png` — empty vessel, 1086 × 1448.
+- `dist/assets/ritual/bamboo-slip-v1.png` — individual slip, 1199 × 1312.
+
+The coin atlas is mapped to front/back faces with a shallow square-holed rim in WebGL. Vessel and slips use separate photographic layers with browser-native animation. This is a designed animation, not a rigid-body physics simulation.
+
+## coins
+
+Use case: product-mockup. Create a photorealistic museum object photography asset for a website animation: ONE horizontal two-frame sprite sheet, two equal square cells side by side, exactly 2:1 overall aspect ratio. LEFT cell: straight-on front view of a single antique Chinese cast bronze cash coin with a square central hole and four naturally worn raised Chinese characters. RIGHT cell: straight-on reverse of the SAME coin, square central hole, sparse worn marks. Each coin is exactly centered in its cell, both the same diameter filling 84% of cell width, front parallel to camera (no perspective tilt). True transparent background including the square holes, no floor, no cast shadow outside objects. Copper-brown bronze, dark irregular oxidation, restrained green verdigris in crevices, polished worn rim, casting pits and fine scratches, real uneven edge. Soft warm light from upper left, gentle cool fill, macro lens, museum conservation photography, sharp authentic microtexture. No diagram, no shiny gold, no mechanical gears, no stylized 3D render, no added labels or numbers, no hands, no watermark. This is one paired-side texture atlas of one object, not a scene.
+
+## vessel
+
+Use case: product-mockup. Photorealistic studio product photograph, isolated on TRUE transparent background, of ONE empty traditional Chinese bamboo divination-stick cylinder. A humble beautifully aged real bamboo tube, not an ornate machine. Vertical cylinder, natural honey-brown bamboo with fine vertical fibers, irregular darker age marks, faint scratches, smooth handling wear, slightly uneven thick open rim, one natural bamboo node near the base. A very subtle faded dark-red narrow fabric binding near the lower third, no writing or decoration. Dark hollow interior visible through the elliptical open mouth. Camera at front, slightly above top rim (about 12 degrees downward), 85mm lens, no wide angle distortion. Cylinder centered, occupies 80% image height, about 55% image width. Entire object including base visible with clean cutout alpha, no floor or props, NO sticks inside, no hands. Soft warm key light upper left and soft cool fill, fine material detail, realistic local shadows and rounded form. Museum-quality object photography, very realistic, not illustration, not CGI-looking, not polished plastic, not brass. Portrait 3:4 composition.
+
+## slip
+
+Use case: product-mockup. One single real slender bamboo fortune slip, photographed straight-on isolated on a TRUE transparent background. Long narrow flat slat with rounded top and gently rounded bottom, aged pale honey bamboo, delicate irregular longitudinal fibers, tiny pores and worn smooth edges, a narrow strip of dark faded vermilion paint only at the very top (about 8% of its length). No letters, no number, no symbols. Fully visible and perfectly upright, front flat face parallel to camera, subtle visible thin edge on right, soft warm upper-left studio illumination, sharp museum product photography, not illustration or 3D-render style. Slat width 1/9 of its length, centered exactly, height fills 92% of the portrait canvas. Transparent all around. Intended as a compositing layer for an interactive fortune-stick vessel.
+

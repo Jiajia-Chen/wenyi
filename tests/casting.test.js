@@ -1,0 +1,6 @@
+import test from 'node:test';import assert from 'node:assert/strict';
+import {coinTotal,castMasks} from '../public/casting.js';import {hexagrams} from '../public/data.js';
+test('Three fair coins have the expected 1:3:3:1 distribution',()=>{const counts={6:0,7:0,8:0,9:0};for(let n=0;n<8;n++)counts[coinTotal([2+(n&1),2+((n>>1)&1),2+((n>>2)&1)])]++;assert.deepEqual(counts,{6:1,7:3,8:3,9:1});});
+test('Line 1 is the bottom bit and only old lines change',()=>{assert.deepEqual(castMasks([7,8,8,8,8,8]),{primary:1,related:1,changing:[]});assert.deepEqual(castMasks([6,7,8,9,7,8]),{primary:26,related:19,changing:[1,4]});assert.equal(hexagrams.find(h=>h.mask===63).number,1);assert.equal(hexagrams.find(h=>h.mask===0).number,2);});
+test('Every possible six-throw cast resolves to valid primary and relating hexagrams',()=>{const masks=new Set(hexagrams.map(h=>h.mask));for(let n=0;n<4096;n++){const vals=Array.from({length:6},(_,i)=>6+((n>>(2*i))&3)),r=castMasks(vals);assert.ok(masks.has(r.primary)&&masks.has(r.related));assert.equal(r.primary^r.related,r.changing.reduce((m,i)=>m|(1<<(i-1)),0));}});
+test('Malformed casts are rejected',()=>{assert.throws(()=>castMasks([6,7,8]));assert.throws(()=>castMasks([6,7,8,9,0,7]));assert.throws(()=>coinTotal([2,3,4]));});

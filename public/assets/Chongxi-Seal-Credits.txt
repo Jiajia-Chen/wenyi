@@ -1,0 +1,11 @@
+崇羲篆體 / Chong Xi Small Seal
+Typeface copyright: Academia Sinica, 2022.
+字形書寫與製作：王心怡；協作：謝清俊、莊德明、季旭昇。
+來源 / Source: https://xiaoxue.iis.sinica.edu.tw/chongxi/
+Download: https://xiaoxue.iis.sinica.edu.tw/chongxi/files/chongxi_seal.zip
+License: CC BY-ND 3.0 TW or later
+https://xiaoxue.iis.sinica.edu.tw/chongxi/copyright.htm
+https://creativecommons.org/licenses/by-nd/3.0/tw/
+
+Font file is redistributed unmodified in scripts/fonts/chongxi_seal.otf.
+Original glyphs 易經 are typeset as a low-opacity decorative background; original Chinese numeral glyphs 一二三四五六七八九十 are typeset in the bronze opening. No glyph outlines or font data have been modified.

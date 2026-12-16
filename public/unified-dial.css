@@ -1,0 +1,42 @@
+/* The name floats above the opening without filling it with a panel. */
+.dial-title{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:28%;text-align:center;pointer-events:none;color:#dcc79e;z-index:1}
+.dial-title strong{display:block;font:clamp(30px,4.5vw,62px)/1.25 Brush,var(--serif);font-weight:400;letter-spacing:.04em;text-shadow:0 2px 14px #0006}
+.dial-title>span{display:block;font:italic 16px/1.4 var(--roman);color:#aeb6a1;margin:10px auto 0;max-width:160px;text-wrap:balance}
+#instrument:has(#fallback:not([hidden])) .dial-title{display:none}
+.unified-controls{background:transparent;border:0;padding:0;bottom:78px}
+.unified-controls #view-reset{font-size:13px;padding:7px 15px;border:1px solid #b59d623b;background:#101b15cc}
+.unified-controls #view-reset span[lang=en]{font-size:12px;margin-top:3px}
+.instrument-hint{gap:10px}.instrument-hint [data-i18n=dragHint]{text-align:center}
+/* A single light square follows attention; all other squares become ink. */
+#gua-grid button{transition:background-color 220ms ease,color 220ms ease,box-shadow 220ms ease;transform:none}
+#gua-grid button:hover{transform:none}
+#gua-grid button :is(small,strong,span){transition:color 220ms ease}
+#gua-grid:has(button:hover) button:not(:hover),#gua-grid:has(button:focus-visible):not(:has(button:hover)) button:not(:focus-visible){background:#080e0b;box-shadow:inset 0 0 18px #0003}
+#gua-grid:has(button:hover) button:not(:hover) strong,#gua-grid:has(button:focus-visible):not(:has(button:hover)) button:not(:focus-visible) strong{color:#7e826e}
+#gua-grid:has(button:hover) button:not(:hover) :is(small,span),#gua-grid:has(button:focus-visible):not(:has(button:hover)) button:not(:focus-visible) :is(small,span){color:#778574}
+#gua-grid button:hover,#gua-grid:not(:has(button:hover)) button:focus-visible{background:#d2ccb7;box-shadow:inset 0 0 0 1px #f0e5c6,0 0 20px #b4b59117}
+#gua-grid button:hover strong,#gua-grid:not(:has(button:hover)) button:focus-visible strong{color:#243026}
+#gua-grid button:hover :is(small,span),#gua-grid:not(:has(button:hover)) button:focus-visible :is(small,span){color:#46533e}
+@media(max-width:850px){.dial-title strong{font-size:44px}.dial-title>span{font-size:14px}.unified-controls{bottom:80px}}
+@media(max-width:540px){.dial-title{width:28%}.dial-title strong{font-size:30px}.dial-title>span{font-size:12px;line-height:1.25;margin-top:5px}.unified-controls{bottom:77px}.instrument-hint .bi-en{font-size:11px}.unified-controls #view-reset{font-size:12px;padding:5px 12px}.unified-controls #view-reset span[lang=en]{font-size:11px}}
+@media(prefers-reduced-motion:reduce){#gua-grid button,#gua-grid button :is(small,strong,span){transition:none}}
+/* Bring the same clear light/ink response to the small homepage trigrams. */
+.elements-grid button{transition:background-color 180ms ease,box-shadow 180ms ease;transform:none}
+.elements-grid button span{transition:color 180ms ease}
+.elements-grid button:hover{transform:none}
+.elements-grid:has(button:hover) button:not(:hover),.elements-grid:has(button:focus-visible):not(:has(button:hover)) button:not(:focus-visible){background:#080e0b}
+.elements-grid:has(button:hover) button:not(:hover) span,.elements-grid:has(button:focus-visible):not(:has(button:hover)) button:not(:focus-visible) span{color:#87927e}
+.elements-grid button:hover,.elements-grid:not(:has(button:hover)) button:focus-visible{background:#e7e2d3;box-shadow:inset 0 0 0 1px #fff4}
+.elements-grid button:hover .trigram,.elements-grid:not(:has(button:hover)) button:focus-visible .trigram{color:#243126}
+.elements-grid button:hover .element-name,.elements-grid:not(:has(button:hover)) button:focus-visible .element-name{color:#243126}
+.elements-grid button:hover>span:last-child,.elements-grid:not(:has(button:hover)) button:focus-visible>span:last-child{color:#465341}
+/* A softer first-screen consultation card; keep its original size and order. */
+.consultation{border-radius:24px;box-shadow:0 25px 80px #0004,inset 0 1px 0 #d5c49a12}
+.consultation:before,.consultation:after{display:none}
+.consultation .number-field{border:1px solid #b8a0733b;border-radius:14px;padding:7px 8px;background:#08100c45;transition:border-color 180ms ease,background-color 180ms ease}
+.consultation .number-field:focus-within{border-color:#c8b1829c;background:#111c14}
+.consultation .number-field input{flex:1;min-width:0;border-radius:8px}
+.consultation .primary{border-radius:14px}
+@media(min-width:851px){.hero{height:auto;min-height:760px;grid-template-rows:minmax(760px,auto);padding-block:28px}}
+@media(max-width:540px){.consultation{border-radius:22px}.consultation .number-field{padding:5px 6px;gap:4px}.consultation .number-field input{width:42px}.consultation .primary{border-radius:12px}}
+@media(prefers-reduced-motion:reduce){.elements-grid button,.elements-grid button span,.consultation .number-field{transition:none}}
